@@ -10,7 +10,7 @@ package topic10guifoundation.examples;
  * This class represent a start program. It keeps main() method separate from the 
  * WelcomeWindow.
  * 
- *  @author Emaliana Kasmuri, FTMK, UTeM
+ * @author Emaliana Kasmuri, FTMK, UTeM
  * for BITP 3113 Object Oriented Programming 
  */
 public class WelcomeApp {
