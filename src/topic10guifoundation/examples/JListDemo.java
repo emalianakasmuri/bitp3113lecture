@@ -1,13 +1,5 @@
 package topic10guifoundation.examples;
 
-/*
- * File name : JListDemo.java
- * Purpose   : A complete program that shows a JList of courses inside a
- *             JScrollPane, with multiple selection allowed.
- * Lecture   : Lecture 9 - GUI Programming in Java (Part 1): GUI Foundation
- * Component : Common Swing components - JList (full version of Figure 9.29)
- */
-
 import java.awt.BorderLayout;
 import java.awt.Dimension;
 import java.util.List;
