@@ -15,6 +15,7 @@ public class BorderLayoutDemo extends JFrame {
      * Builds the window and fills the five regions.
      */
     public BorderLayoutDemo() {
+    	
         super("BorderLayout Demo");
 
         // A JFrame content pane already uses BorderLayout. Setting it again
@@ -40,8 +41,11 @@ public class BorderLayoutDemo extends JFrame {
      * @param args command-line arguments (not used)
      */
     public static void main(String[] args) {
+    	
         BorderLayoutDemo window = new BorderLayoutDemo();
+        
         window.setVisible(true);
+        
         System.out.println("BorderLayout demo displayed.");
     }
 }

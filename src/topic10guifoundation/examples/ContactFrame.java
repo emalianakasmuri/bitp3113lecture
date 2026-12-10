@@ -74,6 +74,7 @@ public class ContactFrame extends JFrame {
      * @return the component count of formPanel
      */
     public int getFormComponentCount() {
+    	
         return formPanel.getComponentCount();
     }
 
@@ -83,6 +84,7 @@ public class ContactFrame extends JFrame {
      * @return the component count of buttonPanel
      */
     public int getButtonComponentCount() {
+    	
         return buttonPanel.getComponentCount();
     }
     
