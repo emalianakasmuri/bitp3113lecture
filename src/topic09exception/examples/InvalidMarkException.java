@@ -2,20 +2,28 @@
 package topic09exception.examples;
 
 /**
- * Thrown when a mark is not between 0 and 100.
- * Extends Exception, so it is a checked exception.
+ * This class represent a customized exception for processing an invalid marks.
+ * 
+ * @author Emaliana Kasmuri, FTMK UTeM
+ * for BITP 3113 Object Oriented Programming
  */
 public class InvalidMarkException extends Exception {
 
-    /** Version number for serialisation; recommended because Exception is Serializable. */
-    private static final long serialVersionUID = 1L;
+	/** 
+	 * Version number for serialisation because Exception is Serializable. 
+	 */
+	private static final long serialVersionUID = 1L;
 
-    /**
-     * Creates the exception with a description.
-     *
-     * @param message explains what went wrong
-     */
-    public InvalidMarkException(String message) {
-        super(message);   // store the message in the Exception superclass
-    }
+	/**
+	 * Constructor
+	 * 
+	 * Creates the exception with a description.
+	 *
+	 * @param message explains what went wrong
+	 */
+	public InvalidMarkException(String message) {
+
+		// store the message in the Exception superclass
+		super(message);   
+	}
 }
