@@ -40,6 +40,7 @@ public class DatabaseConnection {
      *                      not exist, the login fails or no driver is found
      */
     public static Connection getConnection() throws SQLException {
+    	
         // DriverManager finds the driver (MySQL Connector/J) on the build
         // path that understands the jdbc:mysql URL and asks it to connect
         return DriverManager.getConnection(URL, USER, PASSWORD);

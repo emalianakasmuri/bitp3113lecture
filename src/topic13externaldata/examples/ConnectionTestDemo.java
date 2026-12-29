@@ -15,28 +15,28 @@ import java.sql.SQLException;
  */
 public class ConnectionTestDemo {
 
-    /**
-     * Program entry point.
-     *
-     * @param args command-line arguments (not used)
-     */
-    public static void main(String[] args) {
+	/**
+	 * Program entry point.
+	 *
+	 * @param args command-line arguments (not used)
+	 */
+	public static void main(String[] args) {
 
-        // try-with-resources closes the connection automatically
-        try (Connection connection = DatabaseConnection.getConnection()) {
+		// try-with-resources closes the connection automatically
+		try (Connection connection = DatabaseConnection.getConnection()) {
 
-            // DatabaseMetaData describes the database the program is connected to
-            DatabaseMetaData info = connection.getMetaData();
+			// DatabaseMetaData describes the database the program is connected to
+			DatabaseMetaData info = connection.getMetaData();
 
-            System.out.println("Connected to the database successfully.");
-            System.out.println("URL              : " + info.getURL());
-            System.out.println("Database product : " + info.getDatabaseProductName());
-            System.out.println("Database version : " + info.getDatabaseProductVersion());
+			System.out.println("Connected to the database successfully.");
+			System.out.println("URL              : " + info.getURL());
+			System.out.println("Database product : " + info.getDatabaseProductName());
+			System.out.println("Database version : " + info.getDatabaseProductVersion());
 
-        } catch (SQLException e) {
-            
-        	// The message explains what went wrong, e.g. wrong password
-            System.out.println("Connection failed: " + e.getMessage());
-        }
-    }
+		} catch (SQLException e) {
+
+			// The message explains what went wrong, e.g. wrong password
+			System.out.println("Connection failed: " + e.getMessage());
+		}
+	}
 }

@@ -48,6 +48,7 @@ public class MenuFileDemo {
                     reportFile.toAbsolutePath(), total);
 
         } catch (IOException e) {
+        	
             // Any problem with either file is reported here
             System.out.println("File error: " + e.getMessage());
         }

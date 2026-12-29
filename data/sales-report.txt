@@ -1,0 +1,9 @@
+McDonald's Daily Sales Report
+Date: 2026-12-17
+--------------------------------------------
+Product                 Qty  Subtotal (RM)
+Big Mac                   2          33.80
+French Fries              2           9.80
+Coca-Cola                 2           9.00
+--------------------------------------------
+Total sales (RM)                     52.60
