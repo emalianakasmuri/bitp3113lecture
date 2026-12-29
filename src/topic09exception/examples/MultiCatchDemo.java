@@ -3,7 +3,7 @@ package topic09exception.examples;
 /**
  * This class reads a value from an array of text and converts it to a number.
  * 
- *  @author Emaliana Kasmuri, FTMK UTeM
+ * @author Emaliana Kasmuri, FTMK UTeM
  * for BITP 3113 Object Oriented Programming
  */
 public class MultiCatchDemo {
