@@ -1,26 +1,24 @@
-/*
- * File name : MultiCatchDemo.java
- * Purpose   : Shows several catch blocks ordered from specific to general.
- * Lecture   : Lecture 12 - Exception Handling
- * Component : Theory example 12.4 (not part of any case study)
- */
 package topic09exception.examples;
 
 /**
- * Reads a value from an array of text and converts it to a number.
+ * This class reads a value from an array of text and converts it to a number.
+ * 
+ *  @author Emaliana Kasmuri, FTMK UTeM
+ * for BITP 3113 Object Oriented Programming
  */
 public class MultiCatchDemo {
 
-    
     /**
-     * Converts the text at a given position to an int and prints it.
+     * This method converts the text at a given position to an int and 
+     * prints it with demonstration of multiple catch block.
      *
      * @param data  the array of text values
      * @param index the position to read
      */
-    public static void readNumber(String[] data, int index) {
+    public void readNumber(String[] data, int index) {
     	
         try {
+        	
             // May throw ArrayIndexOutOfBoundsException (bad index)
             String text = data[index];
             
@@ -44,17 +42,5 @@ public class MultiCatchDemo {
             // General handler LAST: catches anything the handlers above missed
             System.out.println("Unexpected problem: " + e);
         }
-    }
-
-    /**
-     * Program entry point.
-     *
-     * @param args command-line arguments (not used)
-     */
-    public static void main(String[] args) {
-        String[] data = {"7", "seven"};  // one valid number, one invalid
-        readNumber(data, 0);   // works
-        readNumber(data, 1);   // NumberFormatException
-        readNumber(data, 5);   // ArrayIndexOutOfBoundsException
     }
 }
