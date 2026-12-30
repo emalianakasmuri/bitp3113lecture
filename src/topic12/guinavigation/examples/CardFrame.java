@@ -50,6 +50,8 @@ public class CardFrame extends JFrame {
     private JPanel screenPanel;
 
     /**
+     * Constructor
+     * 
      * Builds the three screens and puts them into one CardLayout panel.
      */
     public CardFrame() {
@@ -59,25 +61,29 @@ public class CardFrame extends JFrame {
         setSize(380, 220);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
-        // One CardLayout object, used by one panel
+        // Create a panel and override to card layout
         cardLayout = new CardLayout();
         screenPanel = new JPanel(cardLayout);
 
         // One listener object handles every navigation button
         CardButtonListener listener = new CardButtonListener(
         		cardLayout, screenPanel);
+        
+        // Build screens
+        JPanel welcomeScreen = buildScreen("Welcome! Click Start to begin.", 
+        		"Start", DETAILS, null, null, listener);
+        JPanel detailsScreen = buildScreen("Details: fill in the form", 
+        		"Next", SUMMARY, "Back", WELCOME, listener);
+        JPanel summaryScreen = buildScreen("Summary: check the details", 
+        		"Home", WELCOME, "Back", DETAILS, listener);
 
         // Each screen is added with a unique name (its card name)
-        screenPanel.add(buildScreen("Welcome! Click Start to begin.", 
-        		"Start", DETAILS, null, null, listener), WELCOME);
-        screenPanel.add(buildScreen("Details: fill in the form", 
-        		"Next", SUMMARY, "Back", WELCOME, listener), DETAILS);
-        screenPanel.add(buildScreen("Summary: check the details", 
-        		"Home", WELCOME, "Back", DETAILS, listener), SUMMARY);
+        screenPanel.add(welcomeScreen, WELCOME);
+        screenPanel.add(detailsScreen, DETAILS);
+        screenPanel.add(summaryScreen, SUMMARY);
 
         add(screenPanel, BorderLayout.CENTER);
 
-        // The first card added (WELCOME) is shown first
     }
 
     /**
@@ -93,6 +99,7 @@ public class CardFrame extends JFrame {
      * @param backText    text of the back button, or null for no back button
      * @param backTo      card name that the back button shows, or null
      * @param listener    the listener registered on every button
+     * 
      * @return the finished screen panel
      */
     private JPanel buildScreen(String title, String forwardText, String forwardTo,
